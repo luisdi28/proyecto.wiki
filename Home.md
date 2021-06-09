@@ -23,3 +23,4 @@ Miércoles 23 de Junio del 2021
  
 
 I Semestre, Año 2021
+![Logo](https://anthoncode.com/wp-content/uploads/2019/01/python-logo-png.png)
