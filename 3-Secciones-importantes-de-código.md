@@ -24,6 +24,7 @@ Función Quicksort:
 La función Quicksort fue capaz de completar y ayudar a realizar el ordenamiento de los mejores 7 puntajes. En primera instancia, se creó un documento “.txt”, el cual guarda los puntajes. Mientras que la función “división” lo que hace es recibir el nombre del usuario, seguido de un guion, más la puntuación obtenida; lo que ejecuta esta función, es que parte la lista en 2 a partir del guion, obteniendo está el nombre y puntaje, pero tomamos solo el valor numérico, pero este está en un “string”, por lo tanto, se transforma de “string” a “int” y se ejecuta la función Quicksort, la cual toma como pivote el elemento 0 de la lista recibida y los ordena de manera descendiente. Finalmente, terminado el ordenamiento, cambia los datos en el documento “txt” y se muestran de manera correcta y ordenada en la Pantalla Ganadores. Todo lo anteriormente mencionado, se muestra en la figura 4.
 
 ![](https://user-images.githubusercontent.com/85205345/122628870-16131600-d076-11eb-86d6-d0c73fc0ee11.jpg)
+
 Figura 4 
 
 
