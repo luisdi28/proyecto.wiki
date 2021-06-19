@@ -2,16 +2,26 @@
 
 "Proyecto N.2 Taller"
 
+
 Curso:
+
+
 Taller de Programación
 
+
 Grupo: 
+
+
 04
  
 Profesor: 
+
+
 Luis Barboza Artavia 
+
  
 Realizado por:
+
 
 Araya Porras Luis Diego 2021086423
 Contreras Luna Carlos Andrés 2021476501
