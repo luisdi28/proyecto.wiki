@@ -11,7 +11,7 @@ Figura 1
 Figura 2
 
 
-Movimiento de los cohetes (enemigos):
+## Movimiento de los cohetes (enemigos):
 
 En el caso del movimiento de los cohetes (en nuestro caso figuras geométricas), se estableció una función “Animación”, en la cual se establecen los valores de unas variables, junto con los movimientos de cada enemigo individualmente. Anteriormente fueron cargadas las imágenes de estos, del mismo modo se trabaja con las coordenadas y se incorporan los movimientos aleatorios estipulados para el desarrollo del juego. Finalmente se incorpora el tiempo de espera para realizar dicha acción y con los “.move”, los elementos ejecutan lo que se les solicita en dicha función. Dicha acción se establece en la figura 3, la cual muestra solo el ejemplo de un movimiento, pero para todas se establece con los mismos criterios.
 
@@ -19,7 +19,7 @@ En el caso del movimiento de los cohetes (en nuestro caso figuras geométricas),
 
 Figura 3
 
-Función Quicksort: 
+## Función Quicksort: 
 
 La función Quicksort fue capaz de completar y ayudar a realizar el ordenamiento de los mejores 7 puntajes. En primera instancia, se creó un documento “.txt”, el cual guarda los puntajes. Mientras que la función “división” lo que hace es recibir el nombre del usuario, seguido de un guion, más la puntuación obtenida; lo que ejecuta esta función, es que parte la lista en 2 a partir del guion, obteniendo está el nombre y puntaje, pero tomamos solo el valor numérico, pero este está en un “string”, por lo tanto, se transforma de “string” a “int” y se ejecuta la función Quicksort, la cual toma como pivote el elemento 0 de la lista recibida y los ordena de manera descendiente. Finalmente, terminado el ordenamiento, cambia los datos en el documento “txt” y se muestran de manera correcta y ordenada en la Pantalla Ganadores. Todo lo anteriormente mencionado, se muestra en la figura 4.
 
