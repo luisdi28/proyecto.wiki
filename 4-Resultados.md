@@ -36,10 +36,15 @@ Figura 10
 
 Figura 11 
 
-Finalmente, si el jugador pierde las 3 vidas en algún nivel o logra completar el juego por completo, en la pantalla de inicio, se le muestra un botón llamado “Pantalla de Ganadores”, el cual le permite acceder a una ventana, que contiene un fondo estático el cual le da una mejor estética al juego, unos labels con texto y luego se muestran las mejores 7 puntuaciones (de mayor a menor), las cuales muestran el nombre con el cual el jugador se registró y la puntuación obtenida a lo largo de los niveles. La representación de esto se muestra en la figura 12.
+También, si el jugador pierde las 3 vidas en algún nivel o logra completar el juego por completo, en la pantalla de inicio, se le muestra un botón llamado “Pantalla de Ganadores”, el cual le permite acceder a una ventana, que contiene un fondo estático el cual le da una mejor estética al juego, unos labels con texto y luego se muestran las mejores 7 puntuaciones (de mayor a menor), las cuales muestran el nombre con el cual el jugador se registró y la puntuación obtenida a lo largo de los niveles. La representación de esto se muestra en la figura 12.
 
 ![](https://user-images.githubusercontent.com/85205345/122628884-27f4b900-d076-11eb-8a66-9febba59c373.jpg)
 
 Figura 12 
 
+Finalmente, ya sea en la pantalla para avanzar al siguiente nivel o en la pantalla que se muestra cuando el jugador pierde las 3 vidas, se muestra un canvas en la esquina como el que se muestra en la Figura 13, el cual le indica al jugador si supero los mejores 7 puntajes y si es así, la posición en la cual se encuentra.
+
+![](https://user-images.githubusercontent.com/85205345/122662178-2f879100-d14e-11eb-8ccc-2bcda676983b.png)
+
+Figura 13
 
